@@ -17,6 +17,7 @@ return new class extends Migration
             $table->string('title'); // Movie Title
             $table->integer('runtime')->nullable(); // Runtime in minutes
             $table->year('release_year'); // The year the movie was released
+            $table->string('photo')->nullable();
 
             // Foreign key column
             $table->foreignId('genre_id')

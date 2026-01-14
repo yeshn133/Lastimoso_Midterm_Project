@@ -46,6 +46,16 @@
                             <span>{{ __('Genres') }}</span>
                         </span>
                     </flux:navlist.item>
+
+                    <flux:navlist.item
+                        icon="trash"
+                        href="{{ route('movies.trash') }}"
+                        :current="request()->routeIs('movies.trash')">
+                        <span class="flex items-center gap-2">
+                            <span class="text-lg">🗑️</span>
+                            <span>{{ __('Trash') }}</span>
+                        </span>
+                    </flux:navlist.item>
                 </flux:navlist.group>
             </flux:navlist>
 
